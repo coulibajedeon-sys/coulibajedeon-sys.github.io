@@ -1,2 +1,5 @@
-# coulibajedeon-sys.github.io
-Mon portofolio
+# Portfolio de Jedéon Coulibaly
+
+Portfolio bilingue (FR / EN) : https://coulibajedeon-sys.github.io
+
+- Version anglaise : https://coulibajedeon-sys.github.io/#en
